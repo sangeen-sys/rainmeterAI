@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+.Ragvenv/
+
+# Environment / secrets
+.env
+
+# Large model files
+*.gguf
+*.bin
+*.safetensors
+
+# Generated RAG data
+data/vectorestore/
+data/metadata/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+Thumbs.db
