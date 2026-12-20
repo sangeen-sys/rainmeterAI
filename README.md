@@ -14,14 +14,13 @@ RainmeterAI/
 
 Current Status
 Rainmeter interface created
-Python backend started
-RAG backend under development
+Python backend mostly done
+basic RAG backend developed
 Local AI models will be used
-Rainmeter and backend integration is planned for later
+Rainmeter and backend integration 
+auto start of ollama to add local model to ask ques
 
 Future Plans
-Connect the Rainmeter UI with the Python backend
-Add document/file retrieval
-Integrate local LLMs
+there is a critical issue it dosent show the reposnse of llm in ranmeter skin , have to debug that 
 Improve the RAG pipeline
 Build a complete Rainmeter-based AI assistant
